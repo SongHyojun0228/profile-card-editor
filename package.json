@@ -1,0 +1,8 @@
+{
+  "name": "profile-card-editor",
+  "version": "1.0.0",
+  "description": "Simple profile card editor with live preview",
+  "scripts": {
+    "start": "python3 -m http.server 8000"
+  }
+}
